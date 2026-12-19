@@ -1,0 +1,10 @@
+{% extends "layout.html" %}
+{% block content %}
+{% for post in posts %}
+    <b> {{ post.name }} </b> <br>
+    <i> {{ post.email }} </i> <br>
+    {% endfor %}
+
+
+
+{% endblock content %}
